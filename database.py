@@ -176,7 +176,7 @@ if conferences:
 
     talks['conferences']['data'].append({
         "title":    "Turning the population likelihood around: gravitational-wave hierarchical inference from population samples",
-        "where":    "\href{https://indico3.cns.s.u-tokyo.ac.jp/event/391/overview}{RESCEU-NBIA workshop} - Tokyo (Japan)",
+        "where":    "\href{https://indico3.cns.s.u-tokyo.ac.jp/event/391/overview}{RESCEU-NBIA workshop on gravitational wave sources} - Tokyo (Japan)",
         "when":     "25-4 Dec 2026",
         "invited":  False,
         "more":     ""
